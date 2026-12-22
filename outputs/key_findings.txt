@@ -1,0 +1,8 @@
+MANUFACTURING DATA ANALYSIS - KEY FINDINGS
+Records analyzed: 500
+Total produced quantity: 230518
+Total rejected quantity: 6475
+Total downtime hours: 381.22
+Highest production machine: CNC-01 (51442 units)
+Highest downtime machine: CNC-01 (81.13 hours)
+Note: Dataset is synthetic/demo data, not real factory records.

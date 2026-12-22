@@ -1,0 +1,6 @@
+machine_id,production_qty,good_qty,rejected_qty,downtime_hours,avg_temperature_c,avg_vibration_mm_s,avg_oee_pct
+CNC-01,51442,49879,1563,81.13,64.86,2.33,66.22
+CNC-02,45676,44406,1270,79.9,64.41,2.33,64.04
+HMC-01,37595,36467,1128,65.53,63.69,2.25,63.86
+LATHE-01,45592,44341,1251,75.23,62.66,2.16,64.62
+VMC-01,50213,48950,1263,79.42,63.36,2.12,65.62
